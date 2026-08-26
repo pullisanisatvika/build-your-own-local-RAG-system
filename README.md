@@ -62,6 +62,8 @@ Run the repeatable evaluation suite against the indexed Attention Is All You Nee
 python evaluate.py
 ```
 
+The evaluation source is [Attention Is All You Need](evaluation_assets/attention_is_all_you_need.pdf), downloaded from the [official arXiv record](https://arxiv.org/abs/1706.03762). Upload this PDF in the app and select it in the chatbot before running the benchmark.
+
 It reports retrieval-source accuracy, context coverage, answer-term accuracy, refusal accuracy, paraphrase robustness, false-premise/prompt-injection resistance, and average/P95 response latency. Review `evaluation_report.json` for each answer and source, then fill in `evaluation_human_review.json` for claim-level groundedness, correctness, and helpfulness.
 
 ### Current benchmark results
